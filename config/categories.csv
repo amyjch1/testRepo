@@ -1,0 +1,37 @@
+category,subcategory,budget_group,active
+Housing,Rent,Housing,TRUE
+Housing,Home Maintenance,Housing,TRUE
+Utilities,Electricity,Utilities,TRUE
+Utilities,Gas,Utilities,TRUE
+Utilities,Water,Utilities,TRUE
+Utilities,Internet,Utilities,TRUE
+Utilities,Phone,Utilities,TRUE
+Groceries,Supermarket,Essentials,TRUE
+Dining,Restaurants,Essentials,TRUE
+Dining,Coffee,Essentials,TRUE
+Transportation,Fuel,Transportation,TRUE
+Transportation,Public Transit,Transportation,TRUE
+Transportation,Rideshare,Transportation,TRUE
+Insurance,Health,Insurance,TRUE
+Insurance,Auto,Insurance,TRUE
+Insurance,Home,Insurance,TRUE
+Healthcare,Medical,Healthcare,TRUE
+Healthcare,Pharmacy,Healthcare,TRUE
+Shopping,General Shopping,Discretionary,TRUE
+Shopping,Amazon Shopping,Discretionary,TRUE
+Shopping,Self Care,Discretionary,TRUE
+Shopping,Pet Care,Discretionary,TRUE
+Entertainment,Streaming,Discretionary,TRUE
+Entertainment,Leisure,Discretionary,TRUE
+Travel,Airfare,Travel,TRUE
+Travel,Hotels,Travel,TRUE
+Travel,Other Travel,Travel,TRUE
+Education,Courses,Education,TRUE
+Taxes,Income Tax,Taxes,TRUE
+Savings,Emergency Fund,Savings,TRUE
+Savings,Investments,Savings,TRUE
+Income,Salary,Income,TRUE
+Income,Refund,Income,TRUE
+Fees,Bank Fee,Fees,TRUE
+Transfers,Internal Transfer,Transfers,TRUE
+Uncategorized,Needs Review,Uncategorized,TRUE

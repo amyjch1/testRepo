@@ -1,0 +1,35 @@
+priority,match_type,pattern,category,subcategory,notes,active
+1,exact,amazon,Shopping,Amazon Shopping,Canonical amazon merchant,TRUE
+1,contains,dragonfly,Shopping,Self Care,Self care merchant rule,TRUE
+1,contains,nurture wellbeing,Shopping,Self Care,Self care merchant rule,TRUE
+1,contains,nails,Shopping,Self Care,Self care keyword rule,TRUE
+1,contains,ulta,Shopping,Self Care,Beauty purchases,TRUE
+1,contains,smalls,Shopping,Pet Care,Cat related purchases,TRUE
+1,contains,chewy,Shopping,Pet Care,Pet supplies purchases,TRUE
+1,contains,pet,Shopping,Pet Care,Pet related purchases,TRUE
+1,contains,good2go,Travel,Other Travel,Travel pass or tolls,TRUE
+2,contains,whole foods,Groceries,Supermarket,Whole Foods purchase,TRUE
+2,contains,thriftway,Groceries,Supermarket,Thriftway grocery purchase,TRUE
+2,contains,trader joe,Groceries,Supermarket,Trader Joe's purchase,TRUE
+2,contains,safeway,Groceries,Supermarket,Safeway purchase,TRUE
+2,contains,kroger,Groceries,Supermarket,Kroger purchase,TRUE
+2,contains,starbucks,Dining,Coffee,Coffee spend,TRUE
+2,contains,uber,Transportation,Rideshare,Rideshare charges,TRUE
+2,contains,lyft,Transportation,Rideshare,Rideshare charges,TRUE
+2,contains,shell,Transportation,Fuel,Fuel purchases,TRUE
+2,contains,chevron,Transportation,Fuel,Fuel purchases,TRUE
+2,contains,netflix,Entertainment,Streaming,Streaming subscriptions,TRUE
+2,contains,spotify,Entertainment,Streaming,Streaming subscriptions,TRUE
+2,contains,comcast,Utilities,Internet,Internet bill,TRUE
+2,contains,verizon,Utilities,Phone,Phone bill,TRUE
+2,contains,at&t,Utilities,Phone,Phone bill,TRUE
+2,contains,pg&e,Utilities,Electricity,Utility bill,TRUE
+2,contains,pge,Utilities,Electricity,Utility bill,TRUE
+2,contains,delta,Travel,Airfare,Air travel,TRUE
+2,contains,alaska airlines,Travel,Airfare,Air travel,TRUE
+2,contains,hilton,Travel,Hotels,Hotel expense,TRUE
+2,contains,marriott,Travel,Hotels,Hotel expense,TRUE
+3,contains,payroll,Income,Salary,Payroll deposit,TRUE
+3,contains,salary,Income,Salary,Payroll deposit,TRUE
+4,contains,transfer,Transfers,Internal Transfer,Potential internal transfer,TRUE
+5,contains,fee,Fees,Bank Fee,Potential fee,TRUE
